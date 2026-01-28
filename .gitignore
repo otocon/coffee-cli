@@ -1,0 +1,26 @@
+# Zig
+zig-cache/
+zig-out/
+.zig-cache/
+
+# Neovim
+.nvim/
+*.swp
+*.swo
+*~
+tags
+
+# IntelliJ / CLion
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+cmake-build-*/
+
+# Antigravity
+.ag/
+
+# OS
+.DS_Store
+Thumbs.db
